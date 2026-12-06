@@ -53,4 +53,5 @@ window.EPISODE_LIST = [
   { id:47, title:"<happy wedding>", date:"2026/11/15公開", desc:"末長くお幸せに！！", src:"https://archive.org/download/coldroomradio_ep47_happywedding/coldroomradio_ep47_happywedding.mp3", release_at: "2026-11-15T18:59:00+09:00" },
   { id:48, title:"<AKNFavorites>", date:"2026/11/22公開", desc:"こう来たか！！！あー！待てないね！！", src:"https://archive.org/download/coldroomradio_ep48_aknfavorites/coldroomradio_ep48_aknfavorites.mp3", release_at: "2026-11-22T18:59:00+09:00" },
   { id:49, title:"<mc&pta>", date:"2026/11/29公開", desc:"MCとP.T.Aのコーナー！について", src:"https://archive.org/download/coldroomradio_ep49_mcandpta/coldroomradio_ep49_mcandpta.mp3", release_at: "2026-11-29T18:59:00+09:00" },
+  { id:50, title:"<prfmtv>", date:"2026/12/06公開", desc:"歌番組のぱひゅーむ！", src:"https://archive.org/download/coldroomradio_ep50_prfmtv/coldroomradio_ep50_prfmtv.mp3", release_at: "2026-12-06T18:59:00+09:00" },
 ];
