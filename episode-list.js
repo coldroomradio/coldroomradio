@@ -55,4 +55,5 @@ window.EPISODE_LIST = [
   { id:49, title:"<mc&pta>", date:"2026/11/29公開", desc:"MCとP.T.Aのコーナー！について", src:"https://archive.org/download/coldroomradio_ep49_mcandpta/coldroomradio_ep49_mcandpta.mp3", release_at: "2026-11-29T18:59:00+09:00" },
   { id:50, title:"<prfmtv>", date:"2026/12/06公開", desc:"歌番組のぱひゅーむ！", src:"https://archive.org/download/coldroomradio_ep50_prfmtv/coldroomradio_ep50_prfmtv.mp3", release_at: "2026-12-06T18:59:00+09:00" },
   { id:51, title:"<miracle music>", date:"2026/12/13公開", desc:"サブスクの一年のまとめ！", src:"https://archive.org/download/coldroomradio_ep51_miraclemusic/coldroomradio_ep51_miraclemusic.mp3", release_at: "2026-12-13T18:59:00+09:00" },
+  { id:52, title:"<cold week>", date:"2026/12/20公開", desc:"来週、楽しみ！！！", src:"https://archive.org/download/coldroomradio_ep52_coldweek/coldroomradio_ep52_coldweek.mp3", release_at: "2026-12-20T18:59:00+09:00" },
 ];
